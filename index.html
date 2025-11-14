@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Performance Barbers – High-End Athletic Grooming</title>
+
+<style>
+/* ---------------------- GLOBAL STYLES ---------------------- */
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    color: #eee;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+section {
+    padding: 70px 8%;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ---------------------- COLORS ---------------------- */
+:root {
+    --gold: #d4af37;
+    --blue: #0d1b2a;
+    --lightblue: #1b263b;
+    --accent: #415a77;
+}
+
+/* ---------------------- HERO ---------------------- */
+.hero {
+    background: url('/mnt/data/910C0B48-C743-4AEB-A8FB-7BFDBD2B0A16.jpeg') center/cover no-repeat;
+    height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.hero-overlay {
+    position: absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.55);
+}
+.hero-content {
+    z-index: 2;
+    max-width: 800px;
+}
+.hero h1 {
+    font-size: 3rem;
+    color: var(--gold);
+}
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* ---------------------- FEATURE GRID ---------------------- */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 30px;
+}
+.feature-box {
+    background: var(--lightblue);
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid var(--gold);
+}
+
+/* ---------------------- SERVICES ---------------------- */
+.service-item {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #333;
+}
+
+/* ---------------------- TWO-COLUMN SECTIONS ---------------------- */
+.split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 40px;
+}
+
+/* ---------------------- GALLERY ---------------------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+/* ---------------------- CONTACT ---------------------- */
+.contact-box {
+    background: var(--lightblue);
+    padding: 30px;
+    border-radius: 12px;
+}
+
+footer {
+    background: #000;
+    color: #bbb;
+    padding: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<!-- ================== HERO ================== -->
+<section class="hero">
+<div class="hero-overlay"></div>
+<div class="hero-content">
+    <h1>Elite Performance Barbers</h1>
+    <p>Where precision grooming meets athletic performance.  
+    Engineered for confidence, crafted for champions.</p>
+</div>
+</section>
+
+<!-- ================== ABOUT ================== -->
+<section>
+<h2 style="color:var(--gold);">About Our Performance Grooming</h2>
+<div class="split">
+    <div>
+        <p>Elite Performance Barbers was created for individuals who demand excellence—from the gym to the boardroom. Our grooming philosophy is built on precision, discipline, and attention to detail. Every haircut is engineered to elevate your presence and confidence.</p>
+        <p>We integrate athletic-inspired techniques, emphasize symmetry, and tailor each style to match your lifestyle. Whether you're preparing for competition or stepping into your daily routine, we give you the clean, controlled, high-performance look that stands out.</p>
+        <p>Our barbers are trained in both modern and classic cutting disciplines, blending sharp lines with natural flow. This ensures a look that is both timeless and competitive. Step inside our space and experience a grooming environment built like a training facility—focused, energized, and elite.</p>
+        <p>Your appearance reflects your mindset. At Elite Performance Barbers, we help you sharpen both.</p>
+    </div>
+    <div>
+        <img src="/mnt/data/61BFA2FD-C4AD-4DBF-85A0-4F236A3A932D.jpeg">
+    </div>
+</div>
+</section>
+
+<!-- ================== FEATURES ================== -->
+<section>
+<h2 style="color:var(--gold);">Why Athletes Choose Us</h2>
+<div class="features">
+    <div class="feature-box">
+        <h3>Precision Craft</h3>
+        <p>Every cut is executed with measurable accuracy. We approach grooming like performance training—repeatability, technique, and flawless form.</p>
+    </div>
+    <div class="feature-box">
+        <h3>High-End Tools</h3>
+        <p>Professional clippers, razors, and finishing equipment ensure each style is built to competition standards.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Performance Environment</h3>
+        <p>A space built like a modern training facility—focused, energetic, and designed for high-achieving individuals.</p>
+    </div>
+    <div class="feature-box">
+        <h3>Elite Grooming Team</h3>
+        <p>Barbers with mastery-level expertise and a passion for sculpting high-performance looks.</p>
+    </div>
+</div>
+</section>
+
+<!-- ================== SERVICES ================== -->
+<section>
+<h2 style="color:var(--gold);">Grooming Services</h2>
+
+<div class="service-item">
+    <h3>Performance Fade</h3>
+    <p>A precision-engineered fade designed to enhance symmetry and jawline structure.</p>
+</div>
+
+<div class="service-item">
+    <h3>Beard Sculpting</h3>
+    <p>Sharp, clean shaping with athletic definition for a structured, powerful look.</p>
+</div>
+
+<div class="service-item">
+    <h3>Hot-Towel Razor Shave</h3>
+    <p>Steam, oils, and a traditional blade finish for peak relaxation and smooth results.</p>
+</div>
+
+<div class="service-item">
+    <h3>Texture & Volume Enhancement</h3>
+    <p>Ideal for athletes who need durable, sweat-resistant style.</p>
+</div>
+
+</section>
+
+<!-- ================== GALLERY ================== -->
+<section>
+<h2 style="color:var(--gold);">Inside the Performance Studio</h2>
+<div class="gallery">
+    <img src="/mnt/data/90755999-CED6-41B1-87B4-B7C5B6FA93F4.jpeg">
+    <img src="/mnt/data/001CB5CD-503E-4C6D-B4E8-7870C47600CE.jpeg">
+    <img src="/mnt/data/437F86B6-DA7D-4F9E-B884-13A29961E68B.jpeg">
+    <img src="/mnt/data/7DD67626-859F-4336-A92B-DC92042E5CA3.jpeg">
+    <img src="/mnt/data/93F23531-BBBA-4683-AE4E-DAAB4DDF6520.jpeg">
+    <img src="/mnt/data/4B6FEF06-73C2-45D5-B042-E643C5A4923F.jpeg">
+</div>
+</section>
+
+<!-- ================== CONTACT ================== -->
+<section>
+<h2 style="color:var(--gold);">Contact & Booking</h2>
+<div class="split">
+    <div class="contact-box">
+        <h3>Elite Performance Barbers</h3>
+        <p>3881 Ten Oaks Rd #C  
+        Glenelg, Maryland</p>
+
+        <p><strong>Phone:</strong> (410) 555-2103</p>
+        <p><strong>Email:</strong> info@eliteperformancebarbers.com</p>
+
+        <p><strong>Hours:</strong><br>
+        Mon–Sat: 9:30am – 7pm<br>
+        Sunday: Closed</p>
+
+        <p><strong>Walk-ins Welcome</strong></p>
+    </div>
+
+    <div>
+        <img src="/mnt/data/61BFA2FD-C4AD-4DBF-85A0-4F236A3A932D.jpeg" style="border:2px solid var(--gold);">
+    </div>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Elite Performance Barbers – Precision Grooming for Athletes</p>
+</footer>
+
+</body>
+</html>
